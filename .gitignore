@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# OS generated files
+Thumbs.db
+
+# Docker
+**/Dockerfile.*.swp
+
+# Local environment files
+.env
+
+# Java
+*.class
+
+# Dependency caches
+/.m2/
+/.gradle/
+
+# Docker compose generated files
+docker-compose.override.yml
+
+# IDE-specific run/debug configs
+runConfigurations/
+
+# temporary files
+*.swp
+*~
