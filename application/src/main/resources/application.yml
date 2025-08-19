@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: keri-demo
+
+server:
+  port: 9000
+
+keri:
+    url: ${KERI_URL:http://127.0.0.1:3901}
+    bootUrl: ${KERI_BOOT_URL:http://127.0.0.1:3903}
+    oracleUrl: ${KERI_ORACLE_URL:http://127.0.0.1:9001/api/v1}
+    identifier:
+        bran: ${KERI_IDENTIFIER_Bran:0ADF2TpptgqcDE5IQUF1H}
+        identifierName: ${KERI_IDENTIFIER_NAME:identity1}
+        role: ${KERI_IDENTIFIER_ROLE:agent}
+    

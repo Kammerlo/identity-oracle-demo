@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: oracle
+
+server:
+  port: 9001
+
+keri:
+    url: ${KERI_URL:http://127.0.0.1:3901}
+    bootUrl: ${KERI_BOOT_URL:http://127.0.0.1:3903}
+    appUrl: ${KERI_APP_URL:http://127.0.0.1:9000/api/v1}
+
+cardano:
+  mnemonic: test test test test test test test test test test test test test test test test test test test test test test test sauce
+  blockfrost:
+    url: ${BLOCKFROST_URL:http://localhost:8081/api/v1/}
+    key: ${BLOCKFROST_KEY:Dummy Key}
