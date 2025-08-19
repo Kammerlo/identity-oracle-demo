@@ -58,7 +58,7 @@ services:
 
   identity-application:
     build:
-      context: ./application
+      context: ./identity-application
       dockerfile: Dockerfile
     environment:
       - KERI_URL=http://keria:3901
@@ -72,7 +72,7 @@ services:
 
   oracle:
     build:
-      context: ./oracle
+      context: ./demo-oracle
       dockerfile: Dockerfile
     image: keri-demo-oracle:local
     ports:
